@@ -4,3 +4,5 @@
 4. Attend class on time 
 5. Visit library 
 6. Apply for IT jobs. 
+11. commit
+12: search
